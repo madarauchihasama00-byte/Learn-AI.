@@ -14,7 +14,7 @@ jobs:
           java-version: 21
       - run: |
           mkdir -p ../app/www
-          cp index.html manifest.json icon.png ../app/www/
+          cp index.html icon.png ../app/www/
           cd ../app
           npm init -y
           npm install @capacitor/core@7 @capacitor/cli@7 @capacitor/android@7
